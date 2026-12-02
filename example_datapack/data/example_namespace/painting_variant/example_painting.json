@@ -1,0 +1,9 @@
+{
+    "asset_id": "example_namespace:example_painting",
+    
+    "title": "Example Painting",
+    "author": "Corvidina",
+    
+    "width":1,
+    "height": 1
+}

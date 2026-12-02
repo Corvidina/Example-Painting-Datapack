@@ -1,0 +1,22 @@
+{
+    "model": {
+        "type":"select",
+        "property":"component",
+        "component":"painting/variant",
+        "cases": [
+            {
+                "when":"example_namespace:example_painting",
+                "model": {
+                    "type":"model",
+                    "model":"example_namespace:item/example_painting"
+                }
+            }
+
+        ],
+        "fallback": {
+            "type": "model",
+            "model": "minecraft:item/painting"
+        }
+
+    }
+}

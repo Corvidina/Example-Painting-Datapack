@@ -1,0 +1,12 @@
+{
+    "type": "stonecutting",
+    
+    "ingredient": "minecraft:painting",
+    "result": {
+        "id": "painting",
+        "components": {
+            "painting/variant": "example_namespace:example_painting"
+        },
+        "count": 1
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "pack": {
+        "description": "Example Painting Resourcepack",
+        "max_format": 104,
+        "min_format": 55
+    }
+}
