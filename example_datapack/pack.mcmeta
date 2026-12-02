@@ -1,0 +1,7 @@
+{
+    "pack": {
+        "description": "Example Painting Datapack",
+        "max_format": 128,
+        "min_format": 71
+    }
+}
